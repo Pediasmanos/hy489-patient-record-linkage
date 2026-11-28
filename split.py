@@ -24,7 +24,7 @@ def split(data=ROOT/'data'):
         w.writeheader()
         w.writerows(test)
 
-    print('done')
+    #print('done')
 
 
 #split()  test tis split
