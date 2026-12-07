@@ -1,5 +1,5 @@
 from split import split
-from profiling import make_profile as profile_data
+from profiling import make_profile as run_profile
 from standardise import build_names
 from link import run as run_linkage
 from pprl import run as run_privacy
@@ -8,7 +8,7 @@ from stress import stress
 
 # Execute the project in dependency order.
 split()
-profile_data()
+run_profile()
 build_names()
 
 result, frozen_model, *_ = run_linkage()
