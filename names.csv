@@ -1,0 +1,161 @@
+field,variant,canonical,source
+given_name,aikaterini,aikaterini,course gen_sites.py name lists
+given_name,anastasia,anastasia,course gen_sites.py name lists
+given_name,andreas,andreas,course gen_sites.py name lists
+given_name,anna,anna,course gen_sites.py name lists
+given_name,antonios,antonios,course gen_sites.py name lists
+given_name,antonis,antonios,course gen_sites.py name lists
+given_name,athanasios,athanasios,course gen_sites.py name lists
+given_name,babis,charalampos,course gen_sites.py name lists
+given_name,charalampos,charalampos,course gen_sites.py name lists
+given_name,charis,charalampos,course gen_sites.py name lists
+given_name,christakis,christos,course gen_sites.py name lists
+given_name,christos,christos,course gen_sites.py name lists
+given_name,chrysa,chrysoula,course gen_sites.py name lists
+given_name,chrysoula,chrysoula,course gen_sites.py name lists
+given_name,despo,despoina,course gen_sites.py name lists
+given_name,despoina,despoina,course gen_sites.py name lists
+given_name,dimitra,dimitra,course gen_sites.py name lists
+given_name,dimitrios,dimitrios,course gen_sites.py name lists
+given_name,dimitris,dimitrios,course gen_sites.py name lists
+given_name,dora,theodora,course gen_sites.py name lists
+given_name,eirini,irini,course gen_sites.py name lists
+given_name,eleftherios,eleftherios,course gen_sites.py name lists
+given_name,eleni,eleni,course gen_sites.py name lists
+given_name,emmanouil,emmanouil,course gen_sites.py name lists
+given_name,evangelos,evangelos,course gen_sites.py name lists
+given_name,evi,paraskevi,course gen_sites.py name lists
+given_name,georgia,georgia,course gen_sites.py name lists
+given_name,georgios,georgios,course gen_sites.py name lists
+given_name,gewrgios,georgios,course gen_sites.py name lists
+given_name,giannis,ioannis,course gen_sites.py name lists
+given_name,giorgia,georgia,course gen_sites.py name lists
+given_name,giorgos,georgios,course gen_sites.py name lists
+given_name,giota,panagiota,course gen_sites.py name lists
+given_name,ioannis,ioannis,course gen_sites.py name lists
+given_name,irini,irini,course gen_sites.py name lists
+given_name,jannis,ioannis,course gen_sites.py name lists
+given_name,kalliopi,kalliopi,course gen_sites.py name lists
+given_name,katerina,aikaterini,course gen_sites.py name lists
+given_name,katina,aikaterini,course gen_sites.py name lists
+given_name,konstantinos,konstantinos,course gen_sites.py name lists
+given_name,kostas,konstantinos,course gen_sites.py name lists
+given_name,lefteris,eleftherios,course gen_sites.py name lists
+given_name,lenio,eleni,course gen_sites.py name lists
+given_name,magda,magdalini,course gen_sites.py name lists
+given_name,magdalini,magdalini,course gen_sites.py name lists
+given_name,manolis,emmanouil,course gen_sites.py name lists
+given_name,manos,emmanouil,course gen_sites.py name lists
+given_name,maria,maria,course gen_sites.py name lists
+given_name,marietta,maria,course gen_sites.py name lists
+given_name,michail,michail,course gen_sites.py name lists
+given_name,michalis,michail,course gen_sites.py name lists
+given_name,mimi,dimitra,course gen_sites.py name lists
+given_name,mimis,dimitrios,course gen_sites.py name lists
+given_name,natasa,anastasia,course gen_sites.py name lists
+given_name,nikolaos,nikolaos,course gen_sites.py name lists
+given_name,nikos,nikolaos,course gen_sites.py name lists
+given_name,ntinos,konstantinos,course gen_sites.py name lists
+given_name,olga,olga,course gen_sites.py name lists
+given_name,panagiota,panagiota,course gen_sites.py name lists
+given_name,panagiotis,panagiotis,course gen_sites.py name lists
+given_name,panos,panagiotis,course gen_sites.py name lists
+given_name,paraskevi,paraskevi,course gen_sites.py name lists
+given_name,penny,panagiota,course gen_sites.py name lists
+given_name,petros,petros,course gen_sites.py name lists
+given_name,popi,kalliopi,course gen_sites.py name lists
+given_name,sakis,athanasios,course gen_sites.py name lists
+given_name,sia,anastasia,course gen_sites.py name lists
+given_name,sofia,sophia,course gen_sites.py name lists
+given_name,sophia,sophia,course gen_sites.py name lists
+given_name,stavros,stavros,course gen_sites.py name lists
+given_name,stavroula,stavroula,course gen_sites.py name lists
+given_name,stelios,stylianos,course gen_sites.py name lists
+given_name,stylianos,stylianos,course gen_sites.py name lists
+given_name,takis,panagiotis,course gen_sites.py name lists
+given_name,thanasis,athanasios,course gen_sites.py name lists
+given_name,theodora,theodora,course gen_sites.py name lists
+given_name,theodoros,theodoros,course gen_sites.py name lists
+given_name,thodoris,theodoros,course gen_sites.py name lists
+given_name,vangelis,evangelos,course gen_sites.py name lists
+given_name,vasileios,vasileios,course gen_sites.py name lists
+given_name,vasiliki,vasiliki,course gen_sites.py name lists
+given_name,vasilis,vasileios,course gen_sites.py name lists
+given_name,vaso,vasiliki,course gen_sites.py name lists
+given_name,vicky,vasiliki,course gen_sites.py name lists
+given_name,voula,paraskevi,course gen_sites.py name lists
+given_name,voula,stavroula,course gen_sites.py name lists
+given_name,yannis,ioannis,course gen_sites.py name lists
+given_name,yorgos,georgios,course gen_sites.py name lists
+given_name,zoi,zoi,course gen_sites.py name lists
+surname,blachaki,vlachakis,course gen_sites.py surname lists and feminine variant rule
+surname,blachakis,vlachakis,course gen_sites.py surname lists and feminine variant rule
+surname,chatzidaki,chatzidakis,course gen_sites.py surname lists and feminine variant rule
+surname,chatzidakis,chatzidakis,course gen_sites.py surname lists and feminine variant rule
+surname,daskalaki,daskalakis,course gen_sites.py surname lists and feminine variant rule
+surname,daskalakis,daskalakis,course gen_sites.py surname lists and feminine variant rule
+surname,dzanaki,tzanakis,course gen_sites.py surname lists and feminine variant rule
+surname,dzanakis,tzanakis,course gen_sites.py surname lists and feminine variant rule
+surname,fragkiadaki,fragkiadakis,course gen_sites.py surname lists and feminine variant rule
+surname,fragkiadakis,fragkiadakis,course gen_sites.py surname lists and feminine variant rule
+surname,frangiadaki,fragkiadakis,course gen_sites.py surname lists and feminine variant rule
+surname,frangiadakis,fragkiadakis,course gen_sites.py surname lists and feminine variant rule
+surname,giannakaki,giannakakis,course gen_sites.py surname lists and feminine variant rule
+surname,giannakakis,giannakakis,course gen_sites.py surname lists and feminine variant rule
+surname,hatzidaki,chatzidakis,course gen_sites.py surname lists and feminine variant rule
+surname,hatzidakis,chatzidakis,course gen_sites.py surname lists and feminine variant rule
+surname,kalogeridis,kalogeridis,course gen_sites.py surname lists and feminine variant rule
+surname,kalogeridou,kalogeridis,course gen_sites.py surname lists and feminine variant rule
+surname,kefalogianni,kefalogiannis,course gen_sites.py surname lists and feminine variant rule
+surname,kefalogiannis,kefalogiannis,course gen_sites.py surname lists and feminine variant rule
+surname,kefaloyanni,kefalogiannis,course gen_sites.py surname lists and feminine variant rule
+surname,kefaloyannis,kefalogiannis,course gen_sites.py surname lists and feminine variant rule
+surname,koutsoubeli,koutsoubelis,course gen_sites.py surname lists and feminine variant rule
+surname,koutsoubelis,koutsoubelis,course gen_sites.py surname lists and feminine variant rule
+surname,koutsoumpeli,koutsoubelis,course gen_sites.py surname lists and feminine variant rule
+surname,koutsoumpelis,koutsoubelis,course gen_sites.py surname lists and feminine variant rule
+surname,kritikos,kritikos,course gen_sites.py surname lists and feminine variant rule
+surname,kritikou,kritikos,course gen_sites.py surname lists and feminine variant rule
+surname,lambraki,lambrakis,course gen_sites.py surname lists and feminine variant rule
+surname,lambrakis,lambrakis,course gen_sites.py surname lists and feminine variant rule
+surname,lampraki,lambrakis,course gen_sites.py surname lists and feminine variant rule
+surname,lamprakis,lambrakis,course gen_sites.py surname lists and feminine variant rule
+surname,manousaka,manousakas,course gen_sites.py surname lists and feminine variant rule
+surname,manousakas,manousakas,course gen_sites.py surname lists and feminine variant rule
+surname,maragaki,maragkakis,course gen_sites.py surname lists and feminine variant rule
+surname,maragakis,maragkakis,course gen_sites.py surname lists and feminine variant rule
+surname,maragkaki,maragkakis,course gen_sites.py surname lists and feminine variant rule
+surname,maragkakis,maragkakis,course gen_sites.py surname lists and feminine variant rule
+surname,markaki,markakis,course gen_sites.py surname lists and feminine variant rule
+surname,markakis,markakis,course gen_sites.py surname lists and feminine variant rule
+surname,mavraki,mavrakis,course gen_sites.py surname lists and feminine variant rule
+surname,mavrakis,mavrakis,course gen_sites.py surname lists and feminine variant rule
+surname,nikolaou,nikolaou,course gen_sites.py surname lists and feminine variant rule
+surname,papadopoulos,papadopoulos,course gen_sites.py surname lists and feminine variant rule
+surname,papadopoulou,papadopoulos,course gen_sites.py surname lists and feminine variant rule
+surname,papoutsaki,papoutsakis,course gen_sites.py surname lists and feminine variant rule
+surname,papoutsakis,papoutsakis,course gen_sites.py surname lists and feminine variant rule
+surname,peraki,perakis,course gen_sites.py surname lists and feminine variant rule
+surname,perakis,perakis,course gen_sites.py surname lists and feminine variant rule
+surname,psaraki,psarakis,course gen_sites.py surname lists and feminine variant rule
+surname,psarakis,psarakis,course gen_sites.py surname lists and feminine variant rule
+surname,saridaki,saridakis,course gen_sites.py surname lists and feminine variant rule
+surname,saridakis,saridakis,course gen_sites.py surname lists and feminine variant rule
+surname,sfakianaki,sfakianakis,course gen_sites.py surname lists and feminine variant rule
+surname,sfakianakis,sfakianakis,course gen_sites.py surname lists and feminine variant rule
+surname,stavrakaki,stavrakakis,course gen_sites.py surname lists and feminine variant rule
+surname,stavrakakis,stavrakakis,course gen_sites.py surname lists and feminine variant rule
+surname,theodoraki,theodorakis,course gen_sites.py surname lists and feminine variant rule
+surname,theodorakis,theodorakis,course gen_sites.py surname lists and feminine variant rule
+surname,tzanaki,tzanakis,course gen_sites.py surname lists and feminine variant rule
+surname,tzanakis,tzanakis,course gen_sites.py surname lists and feminine variant rule
+surname,vlachaki,vlachakis,course gen_sites.py surname lists and feminine variant rule
+surname,vlachakis,vlachakis,course gen_sites.py surname lists and feminine variant rule
+surname,xatzidaki,chatzidakis,course gen_sites.py surname lists and feminine variant rule
+surname,xatzidakis,chatzidakis,course gen_sites.py surname lists and feminine variant rule
+surname,yannakaki,giannakakis,course gen_sites.py surname lists and feminine variant rule
+surname,yannakakis,giannakakis,course gen_sites.py surname lists and feminine variant rule
+surname,zacharioudaki,zacharioudakis,course gen_sites.py surname lists and feminine variant rule
+surname,zacharioudakis,zacharioudakis,course gen_sites.py surname lists and feminine variant rule
+surname,zaharioudaki,zacharioudakis,course gen_sites.py surname lists and feminine variant rule
+surname,zaharioudakis,zacharioudakis,course gen_sites.py surname lists and feminine variant rule
