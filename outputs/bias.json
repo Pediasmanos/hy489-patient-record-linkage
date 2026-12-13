@@ -1,0 +1,6 @@
+{
+  "hospital_test_rows": 250,
+  "estimated_share": 0.616,
+  "true_share": 0.6,
+  "difference_pp": 1.6
+}

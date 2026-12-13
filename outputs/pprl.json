@@ -1,0 +1,17 @@
+{
+  "threshold": 0.71,
+  "test": {
+    "tp": 146,
+    "fp": 17,
+    "fn": 4,
+    "precision": 0.8957055214723927,
+    "recall": 0.9733333333333334,
+    "f1": 0.9329073482428116
+  },
+  "frequency_attack": {
+    "correct_rows": 0,
+    "total_rows": 230,
+    "fraction": 0.0,
+    "distinct_guesses": 40
+  }
+}
